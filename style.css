@@ -1,0 +1,46 @@
+.header {
+  border: 5px solid rgb(68, 68, 68);
+  padding: 50px;
+  background-color: rgb(231, 231, 231);
+  content: 20px ;
+  margin: -8px;  
+  font-size: xxx-large;
+
+}
+.holder1 {
+    border: 5px solid rgb(68, 68, 68);
+  padding: 50px;
+  background-color: rgb(231, 231, 231);
+  content: 20px ;
+  margin: -8px;  
+  font-size: large;
+  align-content: column;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  overflow: scroll;
+}
+.flowers {
+    border: 5px solid rgb(68, 68, 68);
+  padding: 50px;
+  background-color: rgb(247, 183, 183);
+  content: 15px ;
+  margin: -9px; 
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  font-size: large;
+
+}
+.flowers1 {
+    border: 5px solid rgb(68, 68, 68);
+  padding: 50px;
+  background-color: rgb(247, 183, 183);
+  content: 15px ;
+  margin: -9px;   
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  font-size: large;
+
+}
